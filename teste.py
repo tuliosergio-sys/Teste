@@ -71,4 +71,6 @@ for chave in (dados_emp | dados_lqd | dados_ops):
         valor_ops = 0
     print(f"{chave};{valor_emp};{valor_lqd};{valor_ops}")
 
+    # hopihupioh
+
 
